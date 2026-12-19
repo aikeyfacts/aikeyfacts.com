@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /oauth/
+Sitemap: https://aikeyfacts.com/sitemap.xml
