@@ -1,20 +1,15 @@
 Fonts on aikeyfacts.com
 
-The font files in this folder are subsets (Latin characters only, WOFF2 format) of the fonts listed below.
-They are Modified Versions under the SIL Open Font License, Version 1.1, and therefore carry their own names.
-The original fonts and their names belong to their authors.
+mono-500.woff2 · JetBrains Mono Medium
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
 
-akf-display-900.woff2 ("AKF Display"), based on Gabarito
-  Copyright 2023 The Gabarito Project Authors (https://github.com/naipefoundry/gabarito)
+archivo.woff2 · Archivo, Latin subset (weight 100–900, width 100)
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
 
-akf-text-500.woff2, akf-text-600.woff2 ("AKF Text"), based on IBM Plex Sans
-  Copyright 2019 IBM Corp. All rights reserved.
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
 
-akf-hand.woff2 ("AKF Hand"), based on Caveat Brush
-  Copyright 2015 Google Inc. All Rights Reserved.
-
-Each of these fonts is licensed under the SIL Open Font License, Version 1.1.
-This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
